@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name | Portfolio</title>
+<title>Venkataramana Mekani | Portfolio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
 
@@ -28,7 +28,6 @@ body {
   scroll-behavior: smooth;
 }
 
-/* Navbar */
 nav {
   position: fixed;
   width: 100%;
@@ -36,7 +35,6 @@ nav {
   padding: 15px;
   display: flex;
   justify-content: space-between;
-  z-index: 1000;
 }
 
 nav a {
@@ -45,18 +43,15 @@ nav a {
   text-decoration: none;
 }
 
-/* Toggle Button */
 .toggle {
   cursor: pointer;
 }
 
-/* Sections */
 section {
   padding: 100px 20px;
   text-align: center;
 }
 
-/* Cards */
 .container {
   display: flex;
   flex-wrap: wrap;
@@ -68,7 +63,7 @@ section {
   margin: 15px;
   padding: 20px;
   border-radius: 10px;
-  width: 250px;
+  width: 280px;
   transition: 0.3s;
 }
 
@@ -76,29 +71,22 @@ section {
   transform: scale(1.05);
 }
 
-/* Project Images */
-.card img {
-  width: 100%;
-  border-radius: 10px;
-}
-
-/* Button */
 .btn {
   display: inline-block;
   margin-top: 10px;
-  padding: 10px 15px;
+  padding: 10px;
   background: #38bdf8;
   color: white;
   text-decoration: none;
   border-radius: 5px;
 }
 
-/* Animation */
 .hidden {
   opacity: 0;
   transform: translateY(40px);
   transition: 0.6s;
 }
+
 .show {
   opacity: 1;
   transform: translateY(0);
@@ -108,57 +96,104 @@ section {
 
 <body>
 
-<!-- Navbar -->
 <nav>
-  <div><strong>Your Name</strong></div>
+  <div><strong>Venkataramana Mekani</strong></div>
   <div>
     <a href="#about">About</a>
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
     <span class="toggle" onclick="toggleMode()">🌓</span>
   </div>
 </nav>
 
-<!-- Hero -->
 <section id="about">
-  <h1>Hello, I'm Your Name</h1>
-  <p>Web Developer | Designer</p>
+  <h1>Venkataramana Mekani</h1>
+  <p>Senior Front-End Developer | Angular Expert</p>
+  <p>📞 +91 9491503822 | ✉️ venkataramana.mekani7@gmail.com</p>
   <a href="resume.pdf" class="btn" download>Download Resume</a>
+
+  <p style="max-width:800px;margin:auto;margin-top:20px;">
+    9+ years of experience in web development building scalable, high-performance applications using Angular, TypeScript, and modern UI technologies. Passionate about delivering high-quality user experiences.
+  </p>
 </section>
 
-<!-- Projects -->
-<section id="projects" class="hidden">
-  <h2>Projects</h2>
+<section id="experience" class="hidden">
+  <h2>Professional Experience</h2>
   <div class="container">
-
     <div class="card">
-      <img src="https://via.placeholder.com/250" alt="">
-      <h3>Project 1</h3>
-      <a href="#" class="btn">Live Demo</a>
+      <h3>TCS</h3>
+      <p>IT Analyst (2021–Present)</p>
     </div>
 
     <div class="card">
-      <img src="https://via.placeholder.com/250" alt="">
-      <h3>Project 2</h3>
-      <a href="#" class="btn">Live Demo</a>
+      <h3>LTI</h3>
+      <p>Senior Software Engineer (2020–2021)</p>
+    </div>
+
+    <div class="card">
+      <h3>IQuantela</h3>
+      <p>Senior Software Engineer (2014–2020)</p>
+    </div>
+  </div>
+</section>
+
+<section class="hidden">
+  <h2>Skills</h2>
+  <div class="container">
+    <div class="card">Angular 2–15</div>
+    <div class="card">TypeScript</div>
+    <div class="card">JavaScript</div>
+    <div class="card">HTML5 & CSS3</div>
+    <div class="card">Bootstrap / PrimeNG</div>
+    <div class="card">NgRx</div>
+    <div class="card">NodeJS</div>
+    <div class="card">Git / Jira</div>
+  </div>
+</section>
+
+<section id="projects" class="hidden">
+  <h2>Key Projects</h2>
+  <div class="container">
+
+    <div class="card">
+      <h3>Honeywell Aero Portal</h3>
+      <p>Angular 15 | Real-time data dashboard & publications system</p>
+    </div>
+
+    <div class="card">
+      <h3>Tata Motors Fleet System</h3>
+      <p>Vehicle tracking, diagnostics & dashboard analytics</p>
+    </div>
+
+    <div class="card">
+      <h3>TCS DigiFleet</h3>
+      <p>Fleet optimization, tracking & reporting platform</p>
+    </div>
+
+    <div class="card">
+      <h3>COVID Tracking System</h3>
+      <p>Geo tracking & risk monitoring application</p>
     </div>
 
   </div>
 </section>
 
-<!-- Contact -->
 <section id="contact" class="hidden">
   <h2>Contact</h2>
-  <p>Email: your@email.com</p>
+  <p>📧 venkataramana.mekani7@gmail.com</p>
+  <p>📞 +91 9491503822</p>
 </section>
 
+<footer style="text-align:center;padding:20px;">
+  © 2026 Venkataramana Mekani
+</footer>
+
 <script>
-// Dark Mode Toggle
 function toggleMode() {
   document.body.classList.toggle("light");
 }
 
-// Scroll Animation
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
