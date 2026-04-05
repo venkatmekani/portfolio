@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0f172a;
+  --text: #ffffff;
+  --card: #1e293b;
+}
+
+.light {
+  --bg: #f1f5f9;
+  --text: #0f172a;
+  --card: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  width: 100%;
+  background: var(--card);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+nav a {
+  color: var(--text);
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Toggle Button */
+.toggle {
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+/* Cards */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card);
+  margin: 15px;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Project Images */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #38bdf8;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Animation */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div><strong>Your Name</strong></div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <span class="toggle" onclick="toggleMode()">🌓</span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="about">
+  <h1>Hello, I'm Your Name</h1>
+  <p>Web Developer | Designer</p>
+  <a href="resume.pdf" class="btn" download>Download Resume</a>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="hidden">
+  <h2>Projects</h2>
+  <div class="container">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/250" alt="">
+      <h3>Project 1</h3>
+      <a href="#" class="btn">Live Demo</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/250" alt="">
+      <h3>Project 2</h3>
+      <a href="#" class="btn">Live Demo</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="hidden">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+</section>
+
+<script>
+// Dark Mode Toggle
+function toggleMode() {
+  document.body.classList.toggle("light");
+}
+
+// Scroll Animation
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
